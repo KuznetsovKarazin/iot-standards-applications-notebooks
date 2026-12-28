@@ -3,6 +3,7 @@
 usage: python scripts/run_notebooks.py [chapter ...]      without arguments all 26 are run
 Executed copies are written to results/; the notebooks themselves are not changed.
 """
+import json
 import re
 import sys
 import time
@@ -41,6 +42,11 @@ def run(path):
     if not found:
         return f"no comparison found, {seconds:.0f} s", False
     summary = text.strip().splitlines()[0]
+    if found[1] != "0":  # name the first fields, so that the reason can be found
+        report = max(FOLDER.glob(f"work/{path.name[:4]}_*/runs/comparison.json"),
+                     key=lambda file: file.stat().st_mtime)
+        for row in json.loads(report.read_text(encoding="utf-8"))["differences"][:20]:
+            print("   ", row["path"], row["reference"], "->", row["observed"])
     return f"{summary}, {seconds:.0f} s", found[1] == "0"
 
 
