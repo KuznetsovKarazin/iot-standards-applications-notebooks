@@ -52,6 +52,11 @@ def run(path):
 
 def main():
     chapters = {int(value) for value in sys.argv[1:]} or set(range(1, 27))
+    found = [int(path.name[2:4]) for path in FOLDER.glob("ch*.ipynb")]
+    wrong = sorted(number for number in chapters if found.count(number) != 1)
+    if wrong:
+        print("exactly one notebook is expected for each chapter; check:", wrong)
+        return True
     failed = []
     for path in sorted(FOLDER.glob("ch*.ipynb")):
         number = int(path.name[2:4])

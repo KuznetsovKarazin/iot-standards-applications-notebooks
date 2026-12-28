@@ -15,7 +15,7 @@ The recommended route is **open → run → compare → modify → rerun → int
 1. Choose **Run** for a chapter in the table below. The same link is behind the QR code printed in the chapter.
 2. Save a copy to your own Drive before editing. A standard CPU runtime is sufficient.
 3. Choose **Runtime → Run all**. The first code cell downloads the input archive of the chapter from this repository, verifies its SHA-256, and installs missing packages.
-4. Look at the last cell. It compares your results with those printed in the book and names the values that differ.
+4. Look at the last cell. It compares your results with the stored results of the book and prints how many fields differ. The complete list, with the expected and the obtained values, is in `runs/comparison.json`.
 5. Save the folder `runs` before you close the session, because Colab deletes temporary files.
 
 Colab chooses its own versions of Python and of the packages. The notebook reports versions that differ from the tested ones.
@@ -84,7 +84,9 @@ Each notebook and its archive in `notebooks/assets/` form a pair; keep both and 
 
 ## Check the results
 
-The last cell of every notebook runs the program `check_run.py`, which compares all numbers with the reference results of the book at a relative tolerance of 10⁻⁹. Measured run times in Chapters 4, 6, and 14 depend on the computer and are reported separately. The search statistics of the property tests in Exercise 15.1 may also vary.
+The last cell of every notebook runs the program `check_run.py`, which compares all numbers with the reference results of the book (`reference/chNN_results.json`) at a relative tolerance of 10⁻⁹. The group `env` with the package versions is not compared. Measured run times in Chapters 4, 6, and 14 depend on the computer and are reported separately. The search statistics of the property tests in Exercise 15.1 may also vary. The boosting model of Exercise 23.4 depends slightly on the version of scikit-learn (book: 1.10.0); with another version its results are accepted only if they stay close to the reference and the order of the three models is unchanged. Values that follow from a measured time or from a random search are accepted only if they agree with the other values of the same run.
+
+The notebooks were tested in December 2026 with the versions of `requirements.txt` on Linux and Windows, and with the package versions that Google Colab had installed at that time.
 
 All notebooks can be executed and compared with one command:
 
@@ -103,6 +105,7 @@ A [workflow](.github/workflows/notebook-check.yml) does the same on Linux and Wi
 | [`Chapters.csv`](Chapters.csv) | Titles, paths, and SHA-256 checksums |
 | [`requirements.txt`](requirements.txt) | Tested package versions |
 | [`scripts/run_notebooks.py`](scripts/run_notebooks.py) | Execution and comparison of the notebooks |
+| [`CHANGELOG.md`](CHANGELOG.md) | Changes of the notebooks |
 
 ## Cite and contribute
 
@@ -112,4 +115,4 @@ A report about an error is welcome. It should contain the chapter, the failing c
 
 ## License
 
-The code is covered by the [MIT License](LICENSE), and the instructional content by [CC BY-NC 4.0](CONTENT_LICENSE.md), unless a file states otherwise. The material of other authors in Chapters 4, 6, and 7 keeps its own licenses, which are listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). The textbook itself is not part of this repository.
+The code is covered by the [MIT License](LICENSE), and the instructional content by [CC BY-NC 4.0](CONTENT_LICENSE.md), unless a file states otherwise. The material of other authors in Chapters 4, 6, 7, and 23 keeps its own licenses, which are listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). The textbook itself is not part of this repository.

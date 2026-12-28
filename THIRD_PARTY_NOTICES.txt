@@ -166,3 +166,14 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
 LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
 ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
+
+
+THIRD-PARTY NOTICES, CHAPTER 23
+
+John Hogue (2019). Metro Interstate Traffic Volume [Dataset].
+UCI Machine Learning Repository, data set 492. https://doi.org/10.24432/C5X60B
+License: Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+The unchanged file Metro_Interstate_Traffic_Volume.csv.gz is in notebooks/assets/ch23.zip.
+The notebook merges repeated hours, marks missing hours, and divides the data by time.
+The stored file itself is not altered.
