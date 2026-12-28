@@ -1,5 +1,15 @@
 # Changes
 
+## 28 December 2026, references to Volume 1
+
+- **5.1** describes how the XML and CBOR examples were encoded.
+- **13.3 and 17.1** distinguish charge drawn in each operating state from energy measurements on an NB-IoT device.
+- **14.1** gives the final configuration count of 985 out of 1,000 devices.
+- **16.3** describes the probability of detecting a faulty release in the initial group.
+- **20.1** identifies the three simulated sensors and both reference signals.
+
+Only the introductory text of these exercises changed. The code, inputs, saved outputs, and reference results are unchanged. The six notebook checksums in `Chapters.csv` have been updated.
+
 ## 28 December 2026, corrections
 
 The numbers printed in the book are unchanged.
