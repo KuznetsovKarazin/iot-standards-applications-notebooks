@@ -1,0 +1,36 @@
+name: Notebook check
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "notebooks/**"
+      - "requirements.txt"
+      - "scripts/run_notebooks.py"
+      - ".github/workflows/notebook-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    name: ${{ matrix.os }}, chapters ${{ matrix.chapters }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        chapters:
+          - "1 2 3 4 5 6 7"
+          - "8 9 10 11 12 13 14"
+          - "15 16 17 18 19 20"
+          - "21 22 23 24 25 26"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/run_notebooks.py ${{ matrix.chapters }}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these practical notebooks, please cite the textbook and this repository."
+title: "Internet of Things Standards and Applications: Practical Notebooks"
+type: software
+authors:
+  - family-names: Kuznetsov
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0000-0003-2331-6326"
+doi: "10.5281/zenodo.25714459"
+repository-code: "https://github.com/KuznetsovKarazin/iot-standards-applications-notebooks"
+url: "https://github.com/KuznetsovKarazin/iot-standards-applications-notebooks"
+abstract: "Practical Jupyter and Google Colab notebooks accompanying the textbook Internet of Things Standards and Applications."
+keywords:
+  - Internet of Things
+  - IoT
+  - standards
+  - interoperability
+  - Jupyter
+  - Google Colab
+  - teaching materials
+license:
+  - MIT
+  - CC-BY-NC-4.0
+version: "1.0.0"

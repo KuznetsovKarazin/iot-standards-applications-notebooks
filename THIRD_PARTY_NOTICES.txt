@@ -1,0 +1,168 @@
+THIRD-PARTY NOTICES, CHAPTER 4
+The kit is the work of the author except for the material listed here. Checked on 23 December 2026.
+
+------------------------------------------------------------------------
+JSON Schema of the W3C Web of Things (WoT) Thing Description 1.1
+File:     data/td-json-schema-1.1.json (unchanged copy)
+Source:   https://github.com/w3c/wot-thing-description, tag REC1.1,
+          validation/td-json-schema-validation.json
+SHA-256:  87481cfafa3847d0c593c047750e090d4365dcc0f1b5daab3a725d63c991a4da
+          (equal to the file of the tag on 23 December 2026)
+License:  W3C Software and Document License, named in LICENSE.md of the repository
+          (http://www.w3.org/Consortium/Legal/copyright-software)
+Notice:   This kit includes material copied from Web of Things (WoT) Thing Description 1.1,
+          https://www.w3.org/TR/2023/REC-wot-thing-description11-20231205/.
+          Copyright (c) 2023 World Wide Web Consortium.
+
+This work is being provided by the copyright holders under the following license.
+
+License
+By obtaining and/or copying this work, you (the licensee) agree that you have read, understood, and will comply with the following terms and conditions.
+
+Permission to copy, modify, and distribute this work, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the work or portions thereof, including modifications:
+
+     • The full text of this NOTICE in a location viewable to users of the redistributed or derivative work.
+     • Any pre-existing intellectual property disclaimers, notices, or terms and conditions. If none exist, the W3C Software and Document Short Notice should be included.
+     • Notice of any changes or modifications, through a copyright statement on the new code or document such as "This software or document includes material copied from or derived from [title and URI of the W3C document]. Copyright (c) [YEAR] W3C® (MIT, ERCIM, Keio, Beihang)."
+
+Disclaimers
+THIS WORK IS PROVIDED "AS IS," AND COPYRIGHT HOLDERS MAKE NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE OR DOCUMENT WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.
+
+COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF ANY USE OF THE SOFTWARE OR DOCUMENT.
+
+The name and trademarks of copyright holders may NOT be used in advertising or publicity pertaining to the work without specific, written prior permission. Title to copyright in this work will at all times remain with copyright holders.
+
+
+THIRD-PARTY NOTICES, CHAPTER 6
+The kit is the work of the author except for the material listed here. Checked on 23 December 2026.
+
+------------------------------------------------------------------------
+Brick 1.5.0 (excerpt)
+File:     data/brick_subset.csv, 22 pairs "class, subclass_of"; the local names of the
+          classes were written into a CSV file, nothing else was taken over
+Source:   https://github.com/BrickSchema/Brick, release v1.5.0, file Brick.ttl
+SHA-256:  f665c93e5426a66257a8f34173ceb87a4674b9b15286e0390a5a61cfb905f8a9 (Brick.ttl)
+          9ad71343c653040ef47889386f32d7b01b90526cec82c24e5b875d51053b74de (excerpt)
+          All 22 relations are contained in the source file.
+License:  BSD 3-Clause
+
+Copyright (c) 2016-2026, Brick Consortium, Inc.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+  1. Redistributions of source code must retain the above copyright
+     notice, this list of conditions and the following disclaimer.
+
+  2. Redistributions in binary form must reproduce the above
+     copyright notice, this list of conditions and the following
+     disclaimer in the documentation and/or other materials provided
+     with the distribution.
+
+  3. Neither the name of the copyright holder nor the names of any
+     contributors may be used to endorse or promote products derived
+     from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+------------------------------------------------------------------------
+Names of terms used without a copy of the vocabulary (data/terms.csv)
+QUDT 3.5.5, https://qudt.org, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/):
+  names of three terms of the schema and of nine units. Conversion factors that the notebook
+  contains were entered by the author and were not copied from QUDT.
+SOSA/SSN, http://www.w3.org/ns/sosa/, W3C Recommendation of 19 October 2017, and
+  OWL-Time, http://www.w3.org/2006/time#: names of classes and relations.
+RealEstateCore, https://w3id.org/rec: names of the classes Room and Level.
+
+
+THIRD-PARTY NOTICES, CHAPTER 7
+The kit is the work of the author except for the material listed here. Checked on 23 December 2026.
+
+------------------------------------------------------------------------
+JSON Schema of the W3C Web of Things (WoT) Thing Description 1.1
+File:     data/td-json-schema-1.1.json (unchanged copy)
+Source:   https://github.com/w3c/wot-thing-description, tag REC1.1,
+          validation/td-json-schema-validation.json
+SHA-256:  87481cfafa3847d0c593c047750e090d4365dcc0f1b5daab3a725d63c991a4da
+          (equal to the file of the tag on 23 December 2026)
+License:  W3C Software and Document License, named in LICENSE.md of the repository
+          (http://www.w3.org/Consortium/Legal/copyright-software)
+Notice:   This kit includes material copied from Web of Things (WoT) Thing Description 1.1,
+          https://www.w3.org/TR/2023/REC-wot-thing-description11-20231205/.
+          Copyright (c) 2023 World Wide Web Consortium.
+
+This work is being provided by the copyright holders under the following license.
+
+License
+By obtaining and/or copying this work, you (the licensee) agree that you have read, understood, and will comply with the following terms and conditions.
+
+Permission to copy, modify, and distribute this work, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the work or portions thereof, including modifications:
+
+     • The full text of this NOTICE in a location viewable to users of the redistributed or derivative work.
+     • Any pre-existing intellectual property disclaimers, notices, or terms and conditions. If none exist, the W3C Software and Document Short Notice should be included.
+     • Notice of any changes or modifications, through a copyright statement on the new code or document such as "This software or document includes material copied from or derived from [title and URI of the W3C document]. Copyright (c) [YEAR] W3C® (MIT, ERCIM, Keio, Beihang)."
+
+Disclaimers
+THIS WORK IS PROVIDED "AS IS," AND COPYRIGHT HOLDERS MAKE NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE OR DOCUMENT WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.
+
+COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF ANY USE OF THE SOFTWARE OR DOCUMENT.
+
+The name and trademarks of copyright holders may NOT be used in advertising or publicity pertaining to the work without specific, written prior permission. Title to copyright in this work will at all times remain with copyright holders.
+
+------------------------------------------------------------------------
+OMA LwM2M registry (excerpt)
+File:     data/lwm2m_subset.csv, 20 resources of five objects; name, operations, obligation,
+          type, range, and unit, written into a CSV file without the descriptions
+Source:   https://github.com/OpenMobileAlliance/lwm2m-registry, branch prod,
+          commit 99a18ca75f909befe1e943d664aead7b815737d2
+SHA-256:  of the source files on 23 December 2026
+          3303.xml, object version 1.1, 627ba7642817e8cb63301774611530616925b5443da0f4d4ea133836c918c051
+          3304.xml, object version 1.1, 1a3a4fdc31265568601790092e28e6d481661fc6dba55477d114d467df5b1964
+          3305.xml, object version 1.1, 8ac289a80b7333181ec96bee99a89e6da3d67abde100457cb94f71fc4b09255d
+          3308.xml, object version 1.1, 92b75399baaa8cf5325ea2c2bfe2c505b3b85a8394871542457ab88705ccd863
+          3325.xml, object version 1.1, c89eb7bdae7b1078428c58bd94682a3fd84ffabe9d6525a32cad5ca7847dee85
+          1d84ec53493f0bd226ec6c19852e1c3f1415f8bbe7ee5a8f78348130c79759d1 (excerpt)
+          All 20 rows agree with the source files.
+License:  BSD 3-Clause, contained in each source file
+
+BSD-3 Clause License
+
+Copyright 2019 Open Mobile Alliance. 
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+1. Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its
+contributors may be used to endorse or promote products derived
+from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
